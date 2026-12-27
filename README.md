@@ -36,3 +36,6 @@ Manual smoke tests (not executed): default monthly cost INR 52,325 (500 requests
 
 ## V6 Capability as Code
 Open cac.html through the local HTTP server. JSON and a restricted flat YAML scalar subset are supported (not general YAML). The shared ES module SDK exports parse, validate, policy, compile and Registry. Registry versions are immutable within a session, not persistent. Compiler emits provider-specific conceptual service plans, not executable IaC. Approval is self-attested and never authorizes execution. Node.js 20+ commands: `node cac/cli.mjs example`, `node cac/cli.mjs validate cac/example.json`, `node cac/cli.mjs compile cac/example.json`, `node --test cac/test.mjs`. Tests supplied; execution and browser regression testing pending. No external dependencies.
+
+## V7 partner hub
+Open hub.html via local HTTP server. Fictional partner aliases, immutable package versions, JSON manifests, exact-version dependency ordering and cycle/missing checks, license metadata, demo reviews, manifest SHA-256 fingerprint (secure context required), dry-run simulation and commission calculator. No real publisher identity/signature verification, executable sandbox, payments, public publishing or persistence. All data resets on reload. Run `node --test hub/test.mjs` (tests supplied, not executed). Browser and prior-version regression tests pending.
