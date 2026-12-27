@@ -1,0 +1,6 @@
+name = "fdx-cloud"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-01"
+[vars]
+LEADS_ENABLED = "false"
+STAFF_ENABLED = "false"
