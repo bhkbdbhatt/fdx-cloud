@@ -23,3 +23,8 @@ Five browser-local prototypes: Repository (self-reported checklist), Connect (ar
 
 ### V3 manual smoke tests
 Repository: all yes = 100, all no = 0. Connect: switch voice/chat and optional controls; verify component list. Eval: Paris vs Paris with Paris term = pass and 100%; missing term = 0%. Automate: 100 runs, 15 vs 5 minutes = 16.7 hours; verify negative savings and empty steps validation. Growth: 1000 visitors, 5/30/20 percent and INR 50000 = 50 leads, 15 meetings, 3 customers, INR 150000. Verify export, prefill, stale result clearing, keyboard/mobile layout, and V1/V2 regression checklist. Browser tests not yet executed.
+
+## V4 CRM demo
+Open crm.html via the local HTTP server. Add fictional leads, qualify using four equally weighted BANT questions, move through seven stages, download nonbinding proposals, calculate ROI, track five onboarding tasks for won deals, export CSV/JSON. Data is in memory only and resets on reload. No authentication, shared storage or live intake; never enter actual customer data. Production requires authenticated backend, access controls, retention policy and verified lead endpoint.
+
+Smoke tests (not yet executed): add lead with all yes = 100; move to Won and check onboarding; verify open/won totals; ROI 50000 benefit, 10000 cost, 100000 investment = 380000 first-year net, 380% ROI, 2.5 months payback; export CSV/JSON and proposal; verify search/delete/clear and V1–V3 regression.
