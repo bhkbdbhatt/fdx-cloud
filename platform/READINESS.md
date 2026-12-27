@@ -1,0 +1,13 @@
+# Production readiness — not approved for launch
+- [ ] Deploy HTTPS hosting and configure domain
+- [ ] Implement server-side OIDC identity and verified tenant membership; never trust client role selectors
+- [ ] Enforce authorization and tenant isolation at API and database layers; test cross-tenant access
+- [ ] Persistent encrypted storage, backups, retention and deletion
+- [ ] Secure lead intake, consent, spam controls and private CRM
+- [ ] Durable queue, idempotency, retries, dead-letter handling and independent approval gates
+- [ ] Real provider adapters, least privilege credentials, quotas, rollback and cost limits
+- [ ] Tamper-resistant audit records and real telemetry with alerts
+- [ ] Billing reconciliation, tax and payment compliance
+- [ ] Package signing, publisher verification and isolated execution
+- [ ] Browser accessibility, security, load and regression tests; incident response and operational ownership
+- [ ] Legal/privacy review and launch sign-off
