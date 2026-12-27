@@ -17,3 +17,9 @@ By default the form exports a local JSON file; no lead is transmitted. Configure
 
 ### Manual smoke tests
 Check 48 initial offerings, six per division, search and empty state, original catalog buttons, all assessment scores (all zero=0, all partial=50, all in place=100), result invalidation on change, consultation prefill and local JSON export. Test mobile layout and keyboard navigation before launch.
+
+## V3 product playground
+Five browser-local prototypes: Repository (self-reported checklist), Connect (architecture recommendations), Eval (normalized exact match and substring coverage), Automate (ordered steps and estimated hours), Growth (expected-value funnel). Each exports a JSON report and can prefill the existing consultation form. No external APIs, real scans, cloud deployments or outreach. Use sample data. Lead delivery remains unconfigured by default.
+
+### V3 manual smoke tests
+Repository: all yes = 100, all no = 0. Connect: switch voice/chat and optional controls; verify component list. Eval: Paris vs Paris with Paris term = pass and 100%; missing term = 0%. Automate: 100 runs, 15 vs 5 minutes = 16.7 hours; verify negative savings and empty steps validation. Growth: 1000 visitors, 5/30/20 percent and INR 50000 = 50 leads, 15 meetings, 3 customers, INR 150000. Verify export, prefill, stale result clearing, keyboard/mobile layout, and V1/V2 regression checklist. Browser tests not yet executed.
