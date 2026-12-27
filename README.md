@@ -42,3 +42,6 @@ Open hub.html via local HTTP server. Fictional partner aliases, immutable packag
 
 ## V8 unified console
 Open console.html via local HTTP server. Links V1–V7; session-local simulated tenants, roles, job transitions, approval, events, usage and billing. No real identity, tenant security boundary, cloud execution, durable audit or API server. See platform/openapi.json and platform/READINESS.md. Run `node --test cac/test.mjs hub/test.mjs platform/test.mjs` with Node 20+. Browser regression checks from earlier versions remain manual. Tests supplied, execution not verified.
+
+## V9 hardening
+CI workflow runs existing Node tests and syntax checks on push/PR. See production/README.md and production/schema.sql for proposed hosting, database and identity setup. No live endpoint or deployment enabled. Local test execution blocked by network DNS; CI results not verified.
