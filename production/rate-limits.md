@@ -1,0 +1,2 @@
+# Required edge rules (not provisioned)
+In Cloudflare dashboard configure per-IP rate limiting for POST /api/leads (5/minute), POST /api/staff-login (5/minute), and GET /api/staff (30/minute). Use block action with 429 where supported. Verify actual plan supports all rules and pages.dev traffic; if not, use a supported custom domain or durable server-side limiter before enabling either flag. Origin checks and Turnstile do not replace rate limits. Test from a staging client. Do not enable production flags until limits are verified.
