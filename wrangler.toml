@@ -4,3 +4,5 @@ compatibility_date = "2026-12-01"
 [vars]
 LEADS_ENABLED = "false"
 STAFF_ENABLED = "false"
+
+STAFF_ENROLLMENT_ENABLED = "false"
