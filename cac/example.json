@@ -1,0 +1,10 @@
+{
+  "name": "example-agent",
+  "version": "1.0.0",
+  "provider": "aws",
+  "environment": "sandbox",
+  "mode": "approved",
+  "owner": "example-team",
+  "approval": true,
+  "timeout": 60
+}
