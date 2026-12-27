@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FDX Capability v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "version",
+    "provider",
+    "environment",
+    "mode",
+    "owner",
+    "approval",
+    "timeout"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,63}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "provider": {
+      "enum": [
+        "aws",
+        "azure",
+        "gcp",
+        "on-prem"
+      ]
+    },
+    "environment": {
+      "enum": [
+        "sandbox",
+        "staging",
+        "production"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "human",
+        "approved",
+        "automated"
+      ]
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "approval": {
+      "type": "boolean"
+    },
+    "timeout": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3600
+    }
+  }
+}
