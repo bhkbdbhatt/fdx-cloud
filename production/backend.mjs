@@ -5,3 +5,6 @@ export function sameOrigin(request,env){return !!env.PUBLIC_ORIGIN&&request.head
 export function staffAllowed(user,env){return !!user?.id&&user.app_metadata?.fdx_staff===true&&(env.STAFF_IDS||"").split(",").map(x=>x.trim()).includes(user.id);}
 export function dbHeaders(env){return {apikey:env.SUPABASE_SERVICE_ROLE_KEY,Authorization:"Bearer "+env.SUPABASE_SERVICE_ROLE_KEY,"Content-Type":"application/json"};}
 export function configured(env){return /^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(env.SUPABASE_URL||"")&&!!env.SUPABASE_SERVICE_ROLE_KEY;}
+
+// Only inspect claims after the exact bearer token has been verified by Supabase Auth.
+export function hasAal2(token){try{const p=token.split(".");if(p.length!==3)return false;const raw=p[1].replace(/-/g,"+").replace(/_/g,"/");return JSON.parse(atob(raw)).aal==="aal2";}catch{return false;}}
