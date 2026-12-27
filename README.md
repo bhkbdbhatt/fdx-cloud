@@ -28,3 +28,8 @@ Repository: all yes = 100, all no = 0. Connect: switch voice/chat and optional c
 Open crm.html via the local HTTP server. Add fictional leads, qualify using four equally weighted BANT questions, move through seven stages, download nonbinding proposals, calculate ROI, track five onboarding tasks for won deals, export CSV/JSON. Data is in memory only and resets on reload. No authentication, shared storage or live intake; never enter actual customer data. Production requires authenticated backend, access controls, retention policy and verified lead endpoint.
 
 Smoke tests (not yet executed): add lead with all yes = 100; move to Won and check onboarding; verify open/won totals; ROI 50000 benefit, 10000 cost, 100000 investment = 380000 first-year net, 380% ROI, 2.5 months payback; export CSV/JSON and proposal; verify search/delete/clear and V1–V3 regression.
+
+## V5 deployment studio
+Open studio.html using the local HTTP server. Configure five capability templates and four provider options, runtime settings, workforce, self-attested governance, assumed INR costs and simulated KPI targets. Export blueprint and versioned JSON deployment plan. Neither artifact is executable IaC; execution is explicitly disabled. No real pricing lookup, telemetry, provisioning or approval. Use fictional data only.
+
+Manual smoke tests (not executed): default monthly cost INR 52,325 (500 requests cost + 5000 infrastructure + 40000 labor, plus 15%); success 98% below 99% target, latency 500ms meets 1000ms target; reject successes exceeding attempts; unchecked controls flag review; all checked never authorize deployment; verify provider and capability changes, exports, stale output clearing and V1–V4 regression.
