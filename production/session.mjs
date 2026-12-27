@@ -1,0 +1,3 @@
+import {dbHeaders} from "./backend.mjs";
+export function sessionId(token){try{const p=token.split(".");if(p.length!==3)return null;const id=JSON.parse(atob(p[1].replace(/-/g,"+").replace(/_/g,"/"))).session_id;return typeof id==="string"&&/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)?id:null;}catch{return null;}}
+export async function activeSession(token,env){const id=sessionId(token);if(!id)return false;const r=await fetch(env.SUPABASE_URL+"/rest/v1/fdx_revoked_sessions?select=session_id&session_id=eq."+id,{headers:dbHeaders(env),signal:AbortSignal.timeout(5000)});if(!r.ok)throw Error("Session check unavailable");const rows=await r.json();return Array.isArray(rows)&&rows.length===0;}
