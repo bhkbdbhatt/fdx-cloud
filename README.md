@@ -39,3 +39,6 @@ Open cac.html through the local HTTP server. JSON and a restricted flat YAML sca
 
 ## V7 partner hub
 Open hub.html via local HTTP server. Fictional partner aliases, immutable package versions, JSON manifests, exact-version dependency ordering and cycle/missing checks, license metadata, demo reviews, manifest SHA-256 fingerprint (secure context required), dry-run simulation and commission calculator. No real publisher identity/signature verification, executable sandbox, payments, public publishing or persistence. All data resets on reload. Run `node --test hub/test.mjs` (tests supplied, not executed). Browser and prior-version regression tests pending.
+
+## V8 unified console
+Open console.html via local HTTP server. Links V1–V7; session-local simulated tenants, roles, job transitions, approval, events, usage and billing. No real identity, tenant security boundary, cloud execution, durable audit or API server. See platform/openapi.json and platform/READINESS.md. Run `node --test cac/test.mjs hub/test.mjs platform/test.mjs` with Node 20+. Browser regression checks from earlier versions remain manual. Tests supplied, execution not verified.
