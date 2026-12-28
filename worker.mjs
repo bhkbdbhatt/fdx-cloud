@@ -1,0 +1,10 @@
+import {onRequest as middleware} from "./functions/api/_middleware.js";
+import {onRequestGet as config} from "./functions/api/config.js";
+import {onRequestGet as staff} from "./functions/api/staff.js";
+import {onRequestPost as leads} from "./functions/api/leads.js";
+import {onRequestPost as login} from "./functions/api/staff-login.js";
+import {onRequestPost as mfa} from "./functions/api/staff-mfa.js";
+import {onRequestPost as logout} from "./functions/api/staff-logout.js";
+import {json} from "./production/backend.mjs";
+const routes={"/api/config":["GET",config],"/api/staff":["GET",staff],"/api/leads":["POST",leads],"/api/staff-login":["POST",login],"/api/staff-mfa":["POST",mfa],"/api/staff-logout":["POST",logout]};
+export default {async fetch(request,env){const path=new URL(request.url).pathname.replace(/\/+$/,"");if(path==="/api"||path.startsWith("/api/")){if(!Object.hasOwn(routes,path))return json({error:"Not found"},404);const [method,handler]=routes[path];if(request.method!==method)return json({error:"Method not allowed"},405);const ctx={request,env,next:()=>handler({request,env})};return middleware(ctx);}return env.ASSETS.fetch(request);}};
