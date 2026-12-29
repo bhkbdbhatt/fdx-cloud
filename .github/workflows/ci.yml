@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test cac/test.mjs hub/test.mjs platform/test.mjs scripts/regression.mjs production/backend.test.mjs production/integration.test.mjs production/mfa-rate.test.mjs production/session.test.mjs scripts/smoke.test.mjs scripts/value.test.mjs scripts/repository.test.mjs
+      - run: node --test cac/test.mjs hub/test.mjs platform/test.mjs scripts/regression.mjs production/backend.test.mjs production/integration.test.mjs production/mfa-rate.test.mjs production/session.test.mjs scripts/smoke.test.mjs scripts/value.test.mjs scripts/repository.test.mjs scripts/personalize.test.mjs
       - run: find . -type f \( -name '*.js' -o -name '*.mjs' \) -not -path './.git/*' -not -path './dist/*' -not -path './node_modules/*' -print0 | xargs -0 -n1 node --check
 
       - run: node scripts/build.mjs
