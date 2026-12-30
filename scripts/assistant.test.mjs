@@ -1,0 +1,1 @@
+import test from "node:test";import assert from "node:assert/strict";import {reply} from "../assistant-core.mjs";test("routes and safe fallback",()=>{assert.equal(reply("pricing").url,"readiness.html");assert.equal(reply("PageGuard").url,"index.html#portfolio");assert.equal(reply("github").url,"repository.html");assert.match(reply("<script>").message,/rule-based/);});
